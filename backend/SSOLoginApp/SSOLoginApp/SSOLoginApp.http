@@ -1,0 +1,6 @@
+@SSOLoginApp_HostAddress = http://localhost:5140
+
+GET {{SSOLoginApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

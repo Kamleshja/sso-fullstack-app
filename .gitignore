@@ -1,0 +1,10 @@
+# Angular
+frontend/angular-client-app/node_modules
+frontend/angular-client-app/dist
+
+# .NET
+backend/SSOLoginApp/bin
+backend/SSOLoginApp/obj
+
+# Secrets
+backend/SSOLoginApp/appsettings.Development.json
